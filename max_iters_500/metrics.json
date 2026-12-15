@@ -1,0 +1,11 @@
+{
+  "checkpoint": "model_499.pt",
+  "SR": "8/10",
+  "training_seconds": 2399.40145945549,
+  "seed": 1,
+  "num_envs": 4096,
+  "max_iters": 500,
+  "save_interval": 50,
+  "mean_reward": 1093.66552734375,
+  "iteration": 499
+}
